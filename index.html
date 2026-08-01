@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regent Pillars</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="./images/MY logo.png">
+
+</head>
+
+<body>
+    <div id="page-loader">
+    <div class="loader-inner">
+        <div class="loader-glow"></div>
+        <p class="loader-text">Regent Pillars</p>
+    </div>
+</div>
+    <header>
+        <nav>
+            <a href="index.html">
+                <img src="./images/MY logo.png" alt="Logo" class="logo">
+            </a>
+             <ul id="nav-links">
+                <li><a href="index.html" class="home" style="color: #a87f38;">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="language-menu">
+                <a href="#" class="en-select">
+                    <img src="./images/English.png" alt=""> English
+                    <span class="arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
+                            height="16" fill="currentColor">
+                            <path
+                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                            </path>
+                        </svg></span>
+                </a>
+
+                <ul class="en-dropdown">
+                    <li><a href=""><img src="./images/France.png" alt="">France</a></li>
+                    <li><a href=""><img src="./images/Spain.PNG" alt="">Spain</a></li>
+                    <li><a href=""><img src="./images/Germany.png" alt="">Germany</a></li>
+                </ul>
+            </div>
+
+            <div class="login">
+                <a href=""> <span><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M256 72C322.3 72 376 125.7 376 192C376 258.3 322.3 312 256 312C189.7 312 136 258.3 136 192C136 125.7 189.7 72 256 72zM226.3 368L285.7 368C315.4 368 343.4 375.3 368 388.1L368 392.4C348.4 410 336 435.5 336 463.9L336 559.9C336 565.4 336.5 570.8 337.3 576L77.7 576C61.3 576 48 562.7 48 546.3C48 447.8 127.8 368 226.3 368zM528 368.1C528 350.4 513.7 336.1 496 336.1C478.3 336.1 464 350.4 464 368.1L464 416L528 416L528 368.1zM384 464C384 443.1 397.4 425.3 416 418.7L416 368.1C416 323.9 451.8 288.1 496 288.1C540.2 288.1 576 323.9 576 368.1L576 418.7C594.6 425.3 608 443.1 608 464L608 560C608 586.5 586.5 608 560 608L432 608C405.5 608 384 586.5 384 560L384 464z" />
+                        </svg></span> UserLogin</a> |
+                <a href=""><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M21 11.6458V21C21 21.5523 20.5523 22 20 22H4C3.44772 22 3 21.5523 3 21V11.6458C2.37764 10.9407 2 10.0144 2 9V3C2 2.44772 2.44772 2 3 2H21C21.5523 2 22 2.44772 22 3V9C22 10.0144 21.6224 10.9407 21 11.6458ZM14 9C14 8.44772 14.4477 8 15 8C15.5523 8 16 8.44772 16 9C16 10.1046 16.8954 11 18 11C19.1046 11 20 10.1046 20 9V4H4V9C4 10.1046 4.89543 11 6 11C7.10457 11 8 10.1046 8 9C8 8.44772 8.44772 8 9 8C9.55228 8 10 8.44772 10 9C10 10.1046 10.8954 11 12 11C13.1046 11 14 10.1046 14 9Z">
+                            </path>
+                        </svg></span> Vendor</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z"></path>
+                </svg>
+
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z">
+                    </path>
+                </svg>
+            </div>
+
+        </nav>
+    </header>
+    <!-- Hero Section -->
+
+    <section class="hero">
+        <div class="hero-info">
+            <p>Smart & secure real estate investment platform</p>
+            <h1>Invest in The Future of Real Estate.</h1>
+            <a href="#" class="hero-btn">Get Started</a>
+
+            <ul class="hero-num">
+                <li class="stat-item">
+                    <span class="stat-num">9k<span class="span-text">+</span></span>
+                    <span class="stat-label">Member</span>
+                </li>
+                <li class="stat-divider"></li>
+                <li class="stat-item">
+                    <span class="stat-num">3k<span class="span-text">+</span></span>
+                    <span class="stat-label">Investors</span>
+                </li>
+                <li class="stat-divider"></li>
+                <li class="stat-item">
+                    <span class="stat-num">20<span class="span-text">%</span></span>
+                    <span class="stat-label">Profit</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="hero-img">
+            <div class="img-grid">
+                <div class="img-frame top-left">
+                    <img src="./images/IMG_7320.JPG" alt="property">
+                </div>
+
+                <div class="img-frame top-right">
+                    <img src="./images/IMG_7321.JPG" alt="property">
+                </div>
+
+                <div class="img-frame bottom-left">
+                    <img src="./images/IMG_7322.JPG" alt="property">
+                </div>
+
+                <div class="img-frame bottom-right">
+                    <img src="./images/IMG_7323.JPG" alt="property">
+                </div>
+            </div>
+        </div>
+        <div class="hero-pattern">
+            <img src="./images/imgi_1_pattern-3.png" alt="">
+        </div>
+    </section>
+
+    <!-- why invest -->
+    <section class="why-invest">
+       <p class="why-tag">Built to help smart investors invest smarter</p>
+        <h2>Why Invest in Real Estate?</h2>
+
+        <div class="why-invest-grid">
+            <div class="why-ivest-card reveal">
+                <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M320 48C306.7 48 296 58.7 296 72L296 84L294.2 84C257.6 84 228 113.7 228 150.2C228 183.6 252.9 211.8 286 215.9L347 223.5C352.1 224.1 356 228.5 356 233.7C356 239.4 351.4 243.9 345.8 243.9L272 244C256.5 244 244 256.5 244 272C244 287.5 256.5 300 272 300L296 300L296 312C296 325.3 306.7 336 320 336C333.3 336 344 325.3 344 312L344 300L345.8 300C382.4 300 412 270.3 412 233.8C412 200.4 387.1 172.2 354 168.1L293 160.5C287.9 159.9 284 155.5 284 150.3C284 144.6 288.6 140.1 294.2 140.1L360 140C375.5 140 388 127.5 388 112C388 96.5 375.5 84 360 84L344 84L344 72C344 58.7 333.3 48 320 48zM141.3 405.5L98.7 448L64 448C46.3 448 32 462.3 32 480L32 544C32 561.7 46.3 576 64 576L384.5 576C413.5 576 441.8 566.7 465.2 549.5L591.8 456.2C609.6 443.1 613.4 418.1 600.3 400.3C587.2 382.5 562.2 378.7 544.4 391.8L424.6 480L312 480C298.7 480 288 469.3 288 456C288 442.7 298.7 432 312 432L384 432C401.7 432 416 417.7 416 400C416 382.3 401.7 368 384 368L231.8 368C197.9 368 165.3 381.5 141.3 405.5z"/></svg></span>
+                <h5>Secure Investment</h5>
+                <p>Rest assured with our secure investment solutions, your financial future is protected</p>
+            </div>
+            <div class="why-ivest-card reveal">
+                <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M321.5 72C184.5 72 73.5 183 73.5 320C73.5 457 184.5 568 321.5 568C458.5 568 569.5 457 569.5 320C569.5 183 458.5 72 321.5 72zM272 446.8L146.3 321.1L272 195.4L307.2 230.8L283 255L271.9 243.9L194.7 321.1L271.9 398.3L298.5 371.7L245.4 318.8L269.8 294.4L347 371.6L272 446.8zM371 444.6L335.8 409.4L359.9 385L371 396.1L448.2 318.9L371 241.7L344.5 268.2L397.6 321.1L373.2 345.5L296 268.3L371 193.3L496.7 319L371 444.6z"/></svg></span>
+                <h5>Transparent Platform</h5>
+                <p>Experience the confidence of a transparent platform for your peace of mind</p>
+            </div>
+            <div class="why-ivest-card reveal">
+                <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12.5858L16.2426 16.8284L14.8284 18.2426L13 16.415V22H11V16.413L9.17157 18.2426L7.75736 16.8284L12 12.5858ZM12 2C15.5934 2 18.5544 4.70761 18.9541 8.19395C21.2858 8.83154 23 10.9656 23 13.5C23 16.3688 20.8036 18.7246 18.0006 18.9776L18.0009 16.9644C19.6966 16.7214 21 15.2629 21 13.5C21 11.567 19.433 10 17.5 10C17.2912 10 17.0867 10.0183 16.8887 10.054C16.9616 9.7142 17 9.36158 17 9C17 6.23858 14.7614 4 12 4C9.23858 4 7 6.23858 7 9C7 9.36158 7.03838 9.7142 7.11205 10.0533C6.91331 10.0183 6.70879 10 6.5 10C4.567 10 3 11.567 3 13.5C3 15.2003 4.21241 16.6174 5.81986 16.934L6.00005 16.9646L6.00039 18.9776C3.19696 18.7252 1 16.3692 1 13.5C1 10.9656 2.71424 8.83154 5.04648 8.19411C5.44561 4.70761 8.40661 2 12 2Z"></path></svg></span>
+                <h5>Passive Income</h5>
+                <p>Explore opportunities for generating passive income streams</p>
+            </div>
+            <div class="why-ivest-card reveal">
+                <span><?xml version="1.0" encoding="UTF-8"?><svg width="56px" height="56px" viewBox="0 0 24 24" stroke-width="1.3" fill="none" xmlns="http://www.w3.org/2000/svg" color="#000000"><path d="M4 11.4998L3.51493 11.6211C2.62459 11.8437 2 12.6436 2 13.5614V15.4382C2 16.356 2.62459 17.1559 3.51493 17.3785L5.25448 17.8134C5.63317 17.9081 6 17.6217 6 17.2313V11.7683C6 11.3779 5.63317 11.0915 5.25448 11.1862L4 11.4998ZM4 11.4998V11C4 6.58172 7.58172 3 12 3C16.4183 3 20 6.58172 20 11V11.4998M20 11.4998L20.4851 11.6211C21.3754 11.8437 22 12.6436 22 13.5614V15.4382C22 16.356 21.3754 17.1559 20.4851 17.3785L20 17.4998M20 11.4998L18.7455 11.1862C18.3668 11.0915 18 11.3779 18 11.7683V17.2313C18 17.6217 18.3668 17.9081 18.7455 17.8134L20 17.4998M15 20.5H18C19.1046 20.5 20 19.6046 20 18.5V18V17.4998M15 20.5C15 19.6716 14.3284 19 13.5 19H10.5C9.67157 19 9 19.6716 9 20.5C9 21.3284 9.67157 22 10.5 22H13.5C14.3284 22 15 21.3284 15 20.5Z" stroke="#000000" stroke-width="1.3"></path></svg></span>
+                <h5>Support</h5>
+                <p>Count on our dedicated support team for prompt and reliable assistance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties section -->
+     <!-- Latest Properties Section -->
+<section class="properties">
+    <div class="properties-container">
+
+        <!-- Section Header -->
+        <div class="properties-header">
+            <div>
+                <p class="properties-tag">Latest properties</p>
+                <h2><span class="properties-highlight">Explore</span> Latest Properties</h2>
+            </div>
+            <a href="properties.html" class="properties-explore">Explore 
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                </svg>
+            </a>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="properties-grid">
+
+            <!-- Card 1 -->
+            <div class="prop-card reveal">
+                <div class="prop-card-img">
+                    <img src="./images/house1.jpg" alt="Luxury Condominiums">
+                </div>
+                <div class="prop-card-body">
+                    <h3>Luxury Condominiums</h3>
+                    <p class="prop-location">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                        New York, USA
+                    </p>
+                    <div class="prop-progress-bar">
+                        <div class="prop-progress-fill" style="width: 100%"></div>
+                    </div>
+                    <p class="prop-meta">12 Square Feet | $144,000.00 (100%)</p>
+                    <div class="prop-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">25 - 40%</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Repeat (Monthly)</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Yes</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="prop-card-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$12,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="prop-card featured reveal">
+                <div class="prop-card-img">
+                    <img src="./images/house2.jpg" alt="Traditional Machiya Townhouse">
+                    <span class="prop-featured-badge">⭐ Featured</span>
+                </div>
+                <div class="prop-card-body">
+                    <h3>Traditional Machiya Townhouse</h3>
+                    <p class="prop-location">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                        San Francisco, USA
+                    </p>
+                    <div class="prop-progress-bar">
+                        <div class="prop-progress-fill" style="width: 100%"></div>
+                    </div>
+                    <p class="prop-meta">5 Square Feet | $100,000.00 (100%)</p>
+                    <div class="prop-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">$5,000.00</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Onetime</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Yes</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="prop-card-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$20,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="prop-card reveal">
+                <div class="prop-card-img">
+                    <img src="./images/japan.jpg" alt="Elite Horizon">
+                </div>
+                <div class="prop-card-body">
+                    <h3>Elite Horizon</h3>
+                    <p class="prop-location">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                        Tokyo, Japan
+                    </p>
+                    <div class="prop-progress-bar">
+                        <div class="prop-progress-fill" style="width: 100%"></div>
+                    </div>
+                    <p class="prop-meta">2 Square Feet | $45,000.00 (100%)</p>
+                    <div class="prop-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">$5,000.00</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Repeat (Yearly)</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">No</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="prop-card-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$25,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="about-preview">
+  <div class="about-preview-text">
+    <span>About Regent Pillars</span>
+
+    <h2>About Our Real Estate</h2>
+
+    <h4>Finding great properties for investment</h4>
+
+    <p>
+      We help investors discover quality real estate opportunities with clear
+      information, trusted guidance, and a smooth investment experience.
+    </p>
+
+    <a href="#" class="about-preview-btn">Discover More</a>
+  </div>
+
+  <div class="about-preview-image">
+    <img src="./images/ec65243d383453eadb25aacf432026c6.jpg" alt="real estate building">
+
+    <div class="profit-box">
+      <h3>20<span>%</span></h3>
+      <p>Average Profit Up to</p>
+    </div>
+
+    <div class="investor-box">
+      <img src="./images/A7FFA11E-60B2-4D9B-A6C6-6367F2BE6DB5.png" alt="investors">
+      <h3>3K<span>+</span></h3>
+      <p>Investors</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Cities Section -->
+<section class="cities">
+    <div class="cities-container">
+
+        <div class="cities-header">
+            <div>
+                <p class="cities-tag">Cities</p>
+                <h2>Explore By Cities</h2>
+            </div>
+            <div class="cities-arrows">
+                <button class="cities-arrow-btn" id="cities-prev">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"/>
+                    </svg>
+                </button>
+                <button class="cities-arrow-btn" id="cities-next">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                        <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="cities-slider-wrap">
+            <div class="cities-track" id="cities-track">
+
+                <div class="city-card">
+                    <img src="./images/tokyo.jpg" alt="Tokyo">
+                    <div class="city-overlay">
+                        <h3>Tokyo</h3>
+                        <p>1 Property</p>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <img src="./images/new york.jpg" alt="New York">
+                    <div class="city-overlay">
+                        <h3>New York</h3>
+                        <p>7 Properties</p>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <img src="./images/london.jpg" alt="London">
+                    <div class="city-overlay">
+                        <h3>London</h3>
+                        <p>4 Properties</p>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <img src="./images/paris.jpg" alt="Paris">
+                    <div class="city-overlay">
+                        <h3>Paris</h3>
+                        <p>4 Properties</p>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <img src="./images/berline.jpg" alt="Berlin">
+                    <div class="city-overlay">
+                        <h3>Berlin</h3>
+                        <p>2 Properties</p>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <img src="./images/san  frans.jpg" alt="San Francisco">
+                    <div class="city-overlay">
+                        <h3>San Francisco</h3>
+                        <p>1 Property</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Spotlight Section -->
+<section class="spotlight">
+    <div class="spotlight-container">
+
+        <div class="spotlight-header">
+            <div>
+                <p class="properties-tag">Featured properties</p>
+                <h2>All Properties Spotlight</h2>
+            </div>
+            <a href="properties.html" class="properties-explore">Explore
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                </svg>
+            </a>
+        </div>
+
+        <div class="spotlight-list">
+
+            <div class="spotlight-card reveal">
+                <div class="spotlight-img">
+                    <img src="./images/house3.jpg" alt="Traditional Machiya Townhouse">
+                </div>
+                <div class="spotlight-body">
+                    <div class="spotlight-top">
+                        <h3>Traditional Machiya Townhouse</h3>
+                        <p class="prop-location">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                            San Francisco, USA
+                        </p>
+                    </div>
+                    <div class="spotlight-progress">
+                        <div class="prop-progress-bar">
+                            <div class="prop-progress-fill" style="width:100%"></div>
+                        </div>
+                        <p class="prop-meta">5 Investors | $100,000.00 (100%)</p>
+                    </div>
+                    <div class="spotlight-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">$5,000.00</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Onetime</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Yes</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="spotlight-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$20,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="spotlight-card reveal">
+                <div class="spotlight-img">
+                    <img src="./images/house4.jpg" alt="Modern Loft">
+                </div>
+                <div class="spotlight-body">
+                    <div class="spotlight-top">
+                        <h3>Modern Loft</h3>
+                        <p class="prop-location">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                            New York, USA
+                        </p>
+                    </div>
+                    <div class="spotlight-progress">
+                        <div class="prop-progress-bar">
+                            <div class="prop-progress-fill" style="width:100%"></div>
+                        </div>
+                        <p class="prop-meta">10 Investors | $145,400.00 (100%)</p>
+                    </div>
+                    <div class="spotlight-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">5 - 8%</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Lifetime (Monthly)</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Yes</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="spotlight-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$20,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="spotlight-card reveal">
+                <div class="spotlight-img">
+                    <img src="./images/house5.jpg" alt="Luxury Penthouse">
+                </div>
+                <div class="spotlight-body">
+                    <div class="spotlight-top">
+                        <h3>Luxury Penthouse</h3>
+                        <p class="prop-location">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                            London, England
+                        </p>
+                    </div>
+                    <div class="spotlight-progress">
+                        <div class="prop-progress-bar">
+                            <div class="prop-progress-fill" style="width:100%"></div>
+                        </div>
+                        <p class="prop-meta">5 Investors | $50,000.00 (100%)</p>
+                    </div>
+                    <div class="spotlight-stats">
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">$1,000 - $1,500</span>
+                            <span class="prop-stat-label">Profit</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Onetime</span>
+                            <span class="prop-stat-label">Profit Schedule</span>
+                        </div>
+                        <div class="prop-stat">
+                            <span class="prop-stat-val">Yes</span>
+                            <span class="prop-stat-label">Capital Back</span>
+                        </div>
+                    </div>
+                    <div class="spotlight-footer">
+                        <a href="#" class="prop-details-btn">Details</a>
+                        <span class="prop-min-price">$10,000.00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Testimonial section -->
+<section class="testimonial-section">
+  <div class="testimonial-container">
+    <div class="testimonial-left">
+      <span class="testimonial-tag">Investors trust us</span>
+      <h2>What Property Buyers Say</h2>
+
+      <div class="testimonial-dots">
+        <button class="dot active"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+        <button class="dot"></button>
+      </div>
+    </div>
+
+    <div class="testimonial-right">
+      <div class="testimonial-slide active">
+        <p>
+          Regent Pillars made the buying process feel clear from the first call.
+          I understood the location, payment plan, and expected value before making a decision.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-amara.jpg" alt="Amara Collins">
+          <div>
+            <h4>Amara Collins</h4>
+            <span>Lagos, Nigeria</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>
+          I wanted a property investment that felt organized and low stress.
+          Their team explained every step and followed up until everything was settled.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-daniel.jpg" alt="Daniel Brooks">
+          <div>
+            <h4>Daniel Brooks</h4>
+            <span>Texas, USA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>
+          The details were honest and easy to understand. I liked that I could compare options
+          before choosing the property that matched my budget.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-mei.jpg" alt="Mei Tanaka">
+          <div>
+            <h4>Mei Tanaka</h4>
+            <span>Tokyo, Japan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>
+          I have worked with agents before, but this felt more structured.
+          The updates were timely, and the investment information was presented clearly.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-brianna.jpg" alt="Brianna Walker">
+          <div>
+            <h4>Brianna Walker</h4>
+            <span>Atlanta, USA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>
+          What stood out to me was the guidance. I did not feel rushed,
+          and every question I asked was answered with patience.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-claire..JPG" alt="Claire Bennett">
+          <div>
+            <h4>Claire Bennett</h4>
+            <span>London, UK</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <p>
+          Their property recommendations were practical and well explained.
+          I felt more confident because the process was simple and transparent.
+        </p>
+
+        <div class="testimonial-profile">
+          <img src="./images/client-michael.jpg.JPG" alt="Michael Hayes">
+          <div>
+            <h4>Michael Hayes</h4>
+            <span>Toronto, Canada</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="logo-marquee">
+    <div class="logo-track">
+      <span>Regal Homes</span>
+      <span>Urban Nest</span>
+      <span>PrimeStone</span>
+      <span>MetroLand</span>
+      <span>Haven Realty</span>
+      <span>Oakbridge</span>
+
+      <span>Regal Homes</span>
+      <span>Urban Nest</span>
+      <span>PrimeStone</span>
+      <span>MetroLand</span>
+      <span>Haven Realty</span>
+      <span>Oakbridge</span>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Section -->
+<section class="blog">
+    <div class="blog-container">
+
+        <div class="blog-header">
+            <div>
+                <p class="properties-tag">Latest Blog</p>
+                <h2><span class="properties-highlight">Latest</span> News & Insights</h2>
+            </div>
+            <a href="blog.html" class="properties-explore">View All
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                </svg>
+            </a>
+        </div>
+
+        <div class="blog-grid">
+
+            <!-- Card 1 -->
+            <div class="blog-card reveal">
+                <div class="blog-img">
+                    <img src="./images/salesman.jpg" alt="Real Estate Investment Tips">
+                    <div class="blog-date">
+                        <span class="blog-day">12</span>
+                        <span class="blog-month">Mar</span>
+                    </div>
+                </div>
+                <div class="blog-body">
+                    <h3>5 Smart Moves Every First-Time Property Investor Should Make</h3>
+                    <p>Breaking into real estate investment starts with the right strategy. From understanding market cycles to choosing the right location, here is what separates successful investors from the rest...</p>
+                    <a href="blog.html" class="blog-read">Read More</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="blog-card reveal">
+                <div class="blog-img">
+                    <img src="./images/income.jpg" alt="Property Market Trends">
+                    <div class="blog-date">
+                        <span class="blog-day">28</span>
+                        <span class="blog-month">Apr</span>
+                    </div>
+                </div>
+                <div class="blog-body">
+                    <h3>Why Premium Real Estate Continues to Outperform Every Market</h3>
+                    <p>While other investment vehicles fluctuate with global uncertainty, premium real estate has consistently delivered strong returns. We break down the numbers and the reasoning behind this trend...</p>
+                    <a href="blog.html" class="blog-read">Read More</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="blog-card reveal">
+                <div class="blog-img">
+                    <img src="./images/Teach.jpg" alt="Building Real Estate Portfolio">
+                    <div class="blog-date">
+                        <span class="blog-day">15</span>
+                        <span class="blog-month">Jun</span>
+                    </div>
+                </div>
+                <div class="blog-body">
+                    <h3>How to Build a Real Estate Portfolio That Works While You Sleep</h3>
+                    <p>Passive income through real estate is not a myth — it is a strategy. Learn how smart investors structure their portfolios to generate consistent monthly returns without active involvement...</p>
+                    <a href="blog.html" class="blog-read">Read More</a>
+                </div>
+            </div>
+            </div>
+            </section>
+
+            <!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Column 1 — Brand -->
+        <div class="footer-brand">
+            <a href="index.html">
+                <img src="./images/MY logo.png" alt="Regent Pillars" class="footer-logo">
+            </a>
+            <p>Regent Pillars offers a streamlined platform for real estate investors to discover premium properties and build lasting wealth through smart, transparent investments.</p>
+            <div class="footer-socials">
+                <!-- Instagram -->
+                <a href="#" class="footer-social-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M12 2C14.717 2 15.056 2.01 16.122 2.06C19.491 2.208 21.791 4.504 21.94 7.878C21.99 8.944 22 9.283 22 12C22 14.717 21.99 15.056 21.94 16.122C21.791 19.491 19.496 21.791 16.122 21.94C15.056 21.99 14.717 22 12 22C9.283 22 8.944 21.99 7.878 21.94C4.504 21.791 2.209 19.491 2.06 16.122C2.01 15.056 2 14.717 2 12C2 9.283 2.01 8.944 2.06 7.878C2.208 4.509 4.504 2.208 7.878 2.06C8.944 2.01 9.283 2 12 2ZM12 7C9.239 7 7 9.239 7 12C7 14.761 9.239 17 12 17C14.761 17 17 14.761 17 12C17 9.239 14.761 7 12 7ZM12 9C13.657 9 15 10.343 15 12C15 13.657 13.657 15 12 15C10.343 15 9 13.657 9 12C9 10.343 10.343 9 12 9ZM18.5 6.75C18.5 6.06 17.94 5.5 17.25 5.5C16.56 5.5 16 6.06 16 6.75C16 7.44 16.56 8 17.25 8C17.94 8 18.5 7.44 18.5 6.75Z"/>
+                    </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/18dtxCooCH/?mibextid=wwXIfr" target="_blank" class="footer-social-link" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.174 2.097 15.943 2 14.643 2C11.928 2 10 3.657 10 6.7V9.5H7V13.5H10V22H14V13.5Z"/>
+                    </svg>
+                </a>
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/johnpaul-nwudu-7322a2388" target="_blank" class="footer-social-link" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M6.94 5C6.94 5.93 6.18 6.67 5.25 6.67C4.32 6.67 3.56 5.93 3.56 5C3.56 4.07 4.32 3.33 5.25 3.33C6.18 3.33 6.94 4.07 6.94 5ZM7 8.48H3.5V21H7V8.48ZM13.32 8.48H9.84V21H13.28V14.43C13.28 11.23 17.44 10.96 17.44 14.43V21H21V13.22C21 7.01 13.9 7.24 13.28 10.29L13.32 8.48Z"/>
+                    </svg>
+                </a>
+                <!-- Twitter/X -->
+                <a href="#" class="footer-social-link" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M18.244 2.25H21.552L14.325 10.51L22.827 21.75H16.17L10.956 14.933L4.99 21.75H1.68L9.41 12.915L1.254 2.25H8.08L12.793 8.481L18.244 2.25ZM17.083 19.77H18.916L7.084 4.126H5.117L17.083 19.77Z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Column 2 — Quick Links -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <div class="footer-divider"></div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 — Contact -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <div class="footer-divider"></div>
+            <ul class="footer-contact">
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                        <path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/>
+                    </svg>
+                    <span>Lagos, Nigeria</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                        <path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM20 7.238L12.072 14.338L4 7.216V19H20V7.238ZM4.511 5L12.061 11.662L19.502 5H4.511Z"/>
+                    </svg>
+                    <span>johnpaulnwudu@gmail.com</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                        <path d="M21 16.42V19.9561C21 20.4811 20.5941 20.9167 20.0705 20.9537C19.6544 20.9834 19.3086 21 19 21C10.1634 21 3 13.8366 3 5C3 4.69138 3.01659 4.34561 3.04626 3.9295C3.08337 3.40588 3.51894 3 4.04386 3H7.5801C7.83678 3 8.05176 3.19442 8.07753 3.44971C8.10067 3.67625 8.12218 3.85717 8.14207 3.99271C8.34435 5.35361 8.74753 6.65398 9.32142 7.86095C9.4128 8.05877 9.35636 8.29423 9.18453 8.42733L7.09046 9.99989C8.40033 13.0184 10.9816 15.5997 14 16.9095L15.5709 14.8207C15.7058 14.6453 15.9445 14.5889 16.1438 14.6821C17.3493 15.2545 18.6478 15.6565 20.0057 15.8594C20.1399 15.8792 20.3194 15.9005 20.5439 15.9232C20.7985 15.9494 20.9929 16.1644 20.9929 16.42H21Z"/>
+                    </svg>
+                    <span>+234 813 583 6268</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Column 4 — Subscribe -->
+        <div class="footer-col">
+            <h4>Subscribe for Updates</h4>
+            <div class="footer-divider"></div>
+            <p class="footer-subscribe-text">Stay on top of the latest property listings, market insights and investment opportunities.</p>
+            <div class="footer-subscribe">
+                <input type="email" placeholder="Email Address" class="footer-input">
+                <button class="footer-subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+            <div class="footer-lang">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                    <path d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM9.71002 19.6674C8.74743 17.6259 8.15732 15.3742 8.02731 13H4.06189C4.458 16.1765 6.71639 18.7747 9.71002 19.6674ZM10.0307 13C10.1811 15.4388 10.8778 17.7297 12 19.752C13.1222 17.7297 13.8189 15.4388 13.9693 13H10.0307ZM19.9381 13H15.9727C15.8427 15.3742 15.2526 17.6259 14.29 19.6674C17.2836 18.7747 19.542 16.1765 19.9381 13ZM4.06189 11H8.02731C8.15732 8.62577 8.74743 6.37407 9.71002 4.33256C6.71639 5.22533 4.458 7.8235 4.06189 11ZM10.0307 11H13.9693C13.8189 8.56122 13.1222 6.27025 12 4.24799C10.8778 6.27025 10.1811 8.56122 10.0307 11ZM14.29 4.33256C15.2526 6.37407 15.8427 8.62577 15.9727 11H19.9381C19.542 7.8235 17.2836 5.22533 14.29 4.33256Z"/>
+                </svg>
+                <span>English</span>
+                <span>▾</span>
+            </div>
+            <p class="footer-copy">© 2026 <span>Regent Pillars</span>. All Rights Reserved</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+
+    <script src="./java.js"></script>
+</body>
+
+</html>
