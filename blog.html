@@ -12,6 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="icon" type="image/png" href="./images/MY logo.png">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -40,11 +41,14 @@
             <div class="language-menu">
                 <a href="#" class="en-select">
                     <img src="./images/English.png" alt=""> English
-                    <span class="arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                        <path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"></path>
-                    </svg></span>
+                    <span class="arrow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16"
+                            height="16" fill="currentColor">
+                            <path
+                                d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z">
+                            </path>
+                        </svg></span>
                 </a>
-              <ul class="en-dropdown">
+                <ul class="en-dropdown">
                     <li><a href=""><img src="./images/France.png" alt="">France</a></li>
                     <li><a href=""><img src="./images/Spain.PNG" alt="">Spain</a></li>
                     <li><a href=""><img src="./images/Germany.png" alt="">Germany</a></li>
@@ -52,18 +56,22 @@
             </div>
             <div class="login">
                 <a href=""><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
-                    <path d="M256 72C322.3 72 376 125.7 376 192C376 258.3 322.3 312 256 312C189.7 312 136 258.3 136 192C136 125.7 189.7 72 256 72zM226.3 368L285.7 368C315.4 368 343.4 375.3 368 388.1L368 392.4C348.4 410 336 435.5 336 463.9L336 559.9C336 565.4 336.5 570.8 337.3 576L77.7 576C61.3 576 48 562.7 48 546.3C48 447.8 127.8 368 226.3 368zM528 368.1C528 350.4 513.7 336.1 496 336.1C478.3 336.1 464 350.4 464 368.1L464 416L528 416L528 368.1zM384 464C384 443.1 397.4 425.3 416 418.7L416 368.1C416 323.9 451.8 288.1 496 288.1C540.2 288.1 576 323.9 576 368.1L576 418.7C594.6 425.3 608 443.1 608 464L608 560C608 586.5 586.5 608 560 608L432 608C405.5 608 384 586.5 384 560L384 464z"/>
-                </svg></span> UserLogin</a> |
+                            <path
+                                d="M256 72C322.3 72 376 125.7 376 192C376 258.3 322.3 312 256 312C189.7 312 136 258.3 136 192C136 125.7 189.7 72 256 72zM226.3 368L285.7 368C315.4 368 343.4 375.3 368 388.1L368 392.4C348.4 410 336 435.5 336 463.9L336 559.9C336 565.4 336.5 570.8 337.3 576L77.7 576C61.3 576 48 562.7 48 546.3C48 447.8 127.8 368 226.3 368zM528 368.1C528 350.4 513.7 336.1 496 336.1C478.3 336.1 464 350.4 464 368.1L464 416L528 416L528 368.1zM384 464C384 443.1 397.4 425.3 416 418.7L416 368.1C416 323.9 451.8 288.1 496 288.1C540.2 288.1 576 323.9 576 368.1L576 418.7C594.6 425.3 608 443.1 608 464L608 560C608 586.5 586.5 608 560 608L432 608C405.5 608 384 586.5 384 560L384 464z" />
+                        </svg></span> UserLogin</a> |
                 <a href=""><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M21 11.6458V21C21 21.5523 20.5523 22 20 22H4C3.44772 22 3 21.5523 3 21V11.6458C2.37764 10.9407 2 10.0144 2 9V3C2 2.44772 2.44772 2 3 2H21C21.5523 2 22 2.44772 22 3V9C22 10.0144 21.6224 10.9407 21 11.6458ZM14 9C14 8.44772 14.4477 8 15 8C15.5523 8 16 8.44772 16 9C16 10.1046 16.8954 11 18 11C19.1046 11 20 10.1046 20 9V4H4V9C4 10.1046 4.89543 11 6 11C7.10457 11 8 10.1046 8 9C8 8.44772 8.44772 8 9 8C9.55228 8 10 8.44772 10 9C10 10.1046 10.8954 11 12 11C13.1046 11 14 10.1046 14 9Z"/>
-                </svg></span> Vendor</a>
+                            <path
+                                d="M21 11.6458V21C21 21.5523 20.5523 22 20 22H4C3.44772 22 3 21.5523 3 21V11.6458C2.37764 10.9407 2 10.0144 2 9V3C2 2.44772 2.44772 2 3 2H21C21.5523 2 22 2.44772 22 3V9C22 10.0144 21.6224 10.9407 21 11.6458ZM14 9C14 8.44772 14.4477 8 15 8C15.5523 8 16 8.44772 16 9C16 10.1046 16.8954 11 18 11C19.1046 11 20 10.1046 20 9V4H4V9C4 10.1046 4.89543 11 6 11C7.10457 11 8 10.1046 8 9C8 8.44772 8.44772 8 9 8C9.55228 8 10 8.44772 10 9C10 10.1046 10.8954 11 12 11C13.1046 11 14 10.1046 14 9Z" />
+                        </svg></span> Vendor</a>
             </div>
             <div class="hamburger" id="hamburger">
                 <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M3 4H21V6H3V4ZM3 11H21V13H3V11ZM3 18H21V20H3V18Z"></path>
                 </svg>
                 <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"></path>
+                    <path
+                        d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z">
+                    </path>
                 </svg>
             </div>
         </nav>
@@ -74,7 +82,8 @@
         <div class="blog-hero-inner">
             <p class="properties-tag blog-hero-tag">Insights & Updates</p>
             <h1>News, Trends & <span class="blog-gold">Investment Tips</span></h1>
-            <p class="blog-hero-sub">Stay informed with expert insights on real estate markets, investment strategies, and property opportunities across the globe.</p>
+            <p class="blog-hero-sub">Stay informed with expert insights on real estate markets, investment strategies,
+                and property opportunities across the globe.</p>
         </div>
     </section>
 
@@ -86,7 +95,7 @@
             <div class="blog-content">
 
                 <!-- Featured Post -->
-                <div class="blog-featured reveal">
+                <div class="blog-featured" data-aos="fade-up">
                     <div class="blog-featured-img">
                         <img src="./images/salesman.jpg" alt="Featured Post">
                         <div class="blog-featured-badge">Featured</div>
@@ -101,10 +110,15 @@
                             <span class="blog-read-time">5 min read</span>
                         </div>
                         <h2>5 Smart Moves Every First-Time Property Investor Should Make</h2>
-                        <p>Breaking into real estate investment starts with the right strategy. From understanding market cycles to choosing the right location, here is what separates successful investors from the rest. The decisions you make in your first investment define the trajectory of everything that follows.</p>
+                        <p>Breaking into real estate investment starts with the right strategy. From understanding
+                            market cycles to choosing the right location, here is what separates successful investors
+                            from the rest. The decisions you make in your first investment define the trajectory of
+                            everything that follows.</p>
                         <a href="#" class="blog-read-more">Read Full Article
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
-                                <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                                height="16">
+                                <path
+                                    d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                             </svg>
                         </a>
                     </div>
@@ -113,7 +127,7 @@
                 <!-- Blog Grid — 4 more cards -->
                 <div class="blog-sub-grid">
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/income.jpg" alt="Premium Real Estate">
                             <div class="blog-date">
@@ -127,16 +141,19 @@
                                 <span class="blog-read-time">4 min read</span>
                             </div>
                             <h3>Why Premium Real Estate Continues to Outperform Every Market</h3>
-                            <p>While other investment vehicles fluctuate with global uncertainty, premium real estate has consistently delivered strong returns.</p>
+                            <p>While other investment vehicles fluctuate with global uncertainty, premium real estate
+                                has consistently delivered strong returns.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
                     </div>
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/Teach.jpg" alt="Portfolio">
                             <div class="blog-date">
@@ -150,16 +167,19 @@
                                 <span class="blog-read-time">6 min read</span>
                             </div>
                             <h3>How to Build a Real Estate Portfolio That Works While You Sleep</h3>
-                            <p>Passive income through real estate is not a myth — it is a strategy. Learn how smart investors structure their portfolios.</p>
+                            <p>Passive income through real estate is not a myth — it is a strategy. Learn how smart
+                                investors structure their portfolios.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
                     </div>
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/tokyo.jpg" alt="Global Cities">
                             <div class="blog-date">
@@ -173,16 +193,19 @@
                                 <span class="blog-read-time">5 min read</span>
                             </div>
                             <h3>The Top 3 Global Cities Attracting Real Estate Investment in 2026</h3>
-                            <p>Tokyo, London, and New York continue to dominate cross-border investment flows. Here is why savvy investors are doubling down.</p>
+                            <p>Tokyo, London, and New York continue to dominate cross-border investment flows. Here is
+                                why savvy investors are doubling down.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
                     </div>
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/london.jpg" alt="Transparency">
                             <div class="blog-date">
@@ -196,16 +219,19 @@
                                 <span class="blog-read-time">3 min read</span>
                             </div>
                             <h3>Why Transparency Is the Most Underrated Factor in Real Estate</h3>
-                            <p>Most investors focus on returns and location. But the platforms that last are the ones that show you everything — before you sign.</p>
+                            <p>Most investors focus on returns and location. But the platforms that last are the ones
+                                that show you everything — before you sign.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
                     </div>
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/new york.jpg" alt="First Investment">
                             <div class="blog-date">
@@ -219,16 +245,19 @@
                                 <span class="blog-read-time">7 min read</span>
                             </div>
                             <h3>What Nobody Tells You Before Your First Real Estate Investment</h3>
-                            <p>The mistakes first-time investors make are predictable — and preventable. We break down what to watch before you commit a single dollar.</p>
+                            <p>The mistakes first-time investors make are predictable — and preventable. We break down
+                                what to watch before you commit a single dollar.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
                     </div>
 
-                    <div class="blog-card reveal">
+                    <div class="blog-card" data-aos="fade-up">
                         <div class="blog-img">
                             <img src="./images/paris.jpg" alt="Passive Income">
                             <div class="blog-date">
@@ -242,10 +271,13 @@
                                 <span class="blog-read-time">4 min read</span>
                             </div>
                             <h3>How Passive Income From Property Changes Your Financial Life</h3>
-                            <p>When your investments generate income while you sleep, everything changes. Here is how consistent property returns compound over time.</p>
+                            <p>When your investments generate income while you sleep, everything changes. Here is how
+                                consistent property returns compound over time.</p>
                             <a href="#" class="blog-read">Read More
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13">
-                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                    width="13" height="13">
+                                    <path
+                                        d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z" />
                                 </svg>
                             </a>
                         </div>
@@ -263,8 +295,10 @@
                     <div class="sidebar-search">
                         <input type="text" placeholder="Search articles...">
                         <button>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
-                                <path d="M18.031 16.6168L22.3137 20.8995L20.8995 22.3137L16.6168 18.031C15.0769 19.263 13.124 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20 13.124 19.263 15.0769 18.031 16.6168ZM16.0247 15.8748C17.2475 14.6146 18 12.8956 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18C12.8956 18 14.6146 17.2475 15.8748 16.0247L16.0247 15.8748Z"/>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                                height="16">
+                                <path
+                                    d="M18.031 16.6168L22.3137 20.8995L20.8995 22.3137L16.6168 18.031C15.0769 19.263 13.124 20 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20 13.124 19.263 15.0769 18.031 16.6168ZM16.0247 15.8748C17.2475 14.6146 18 12.8956 18 11C18 7.1325 14.8675 4 11 4C7.1325 4 4 7.1325 4 11C4 14.8675 7.1325 18 11 18C12.8956 18 14.6146 17.2475 15.8748 16.0247L16.0247 15.8748Z" />
                             </svg>
                         </button>
                     </div>
@@ -365,7 +399,8 @@
     <section class="blog-cta">
         <div class="blog-cta-inner">
             <h2>Want More <span class="blog-gold">Expert Insights?</span></h2>
-            <p>Subscribe to our newsletter and get the latest real estate trends, investment tips, and property listings delivered to your inbox.</p>
+            <p>Subscribe to our newsletter and get the latest real estate trends, investment tips, and property listings
+                delivered to your inbox.</p>
             <div class="blog-cta-form">
                 <input type="email" placeholder="Enter your email address">
                 <button>Subscribe Now</button>
@@ -380,19 +415,38 @@
                 <a href="index.html">
                     <img src="./images/MY logo.png" alt="Regent Pillars" class="footer-logo">
                 </a>
-                <p>Regent Pillars offers a streamlined platform for real estate investors to discover premium properties and build lasting wealth through smart, transparent investments.</p>
+                <p>Regent Pillars offers a streamlined platform for real estate investors to discover premium properties
+                    and build lasting wealth through smart, transparent investments.</p>
                 <div class="footer-socials">
                     <a href="#" class="footer-social-link" aria-label="Instagram">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2C14.717 2 15.056 2.01 16.122 2.06C19.491 2.208 21.791 4.504 21.94 7.878C21.99 8.944 22 9.283 22 12C22 14.717 21.99 15.056 21.94 16.122C21.791 19.491 19.496 21.791 16.122 21.94C15.056 21.99 14.717 22 12 22C9.283 22 8.944 21.99 7.878 21.94C4.504 21.791 2.209 19.491 2.06 16.122C2.01 15.056 2 14.717 2 12C2 9.283 2.01 8.944 2.06 7.878C2.208 4.509 4.504 2.208 7.878 2.06C8.944 2.01 9.283 2 12 2ZM12 7C9.239 7 7 9.239 7 12C7 14.761 9.239 17 12 17C14.761 17 17 14.761 17 12C17 9.239 14.761 7 12 7ZM12 9C13.657 9 15 10.343 15 12C15 13.657 13.657 15 12 15C10.343 15 9 13.657 9 12C9 10.343 10.343 9 12 9ZM18.5 6.75C18.5 6.06 17.94 5.5 17.25 5.5C16.56 5.5 16 6.06 16 6.75C16 7.44 16.56 8 17.25 8C17.94 8 18.5 7.44 18.5 6.75Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18"
+                            height="18">
+                            <path
+                                d="M12 2C14.717 2 15.056 2.01 16.122 2.06C19.491 2.208 21.791 4.504 21.94 7.878C21.99 8.944 22 9.283 22 12C22 14.717 21.99 15.056 21.94 16.122C21.791 19.491 19.496 21.791 16.122 21.94C15.056 21.99 14.717 22 12 22C9.283 22 8.944 21.99 7.878 21.94C4.504 21.791 2.209 19.491 2.06 16.122C2.01 15.056 2 14.717 2 12C2 9.283 2.01 8.944 2.06 7.878C2.208 4.509 4.504 2.208 7.878 2.06C8.944 2.01 9.283 2 12 2ZM12 7C9.239 7 7 9.239 7 12C7 14.761 9.239 17 12 17C14.761 17 17 14.761 17 12C17 9.239 14.761 7 12 7ZM12 9C13.657 9 15 10.343 15 12C15 13.657 13.657 15 12 15C10.343 15 9 13.657 9 12C9 10.343 10.343 9 12 9ZM18.5 6.75C18.5 6.06 17.94 5.5 17.25 5.5C16.56 5.5 16 6.06 16 6.75C16 7.44 16.56 8 17.25 8C17.94 8 18.5 7.44 18.5 6.75Z" />
+                        </svg>
                     </a>
-                    <a href="https://www.facebook.com/share/18dtxCooCH/?mibextid=wwXIfr" target="_blank" class="footer-social-link" aria-label="Facebook">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.174 2.097 15.943 2 14.643 2C11.928 2 10 3.657 10 6.7V9.5H7V13.5H10V22H14V13.5Z"/></svg>
+                    <a href="https://www.facebook.com/share/18dtxCooCH/?mibextid=wwXIfr" target="_blank"
+                        class="footer-social-link" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18"
+                            height="18">
+                            <path
+                                d="M14 13.5H16.5L17.5 9.5H14V7.5C14 6.47 14 5.5 16 5.5H17.5V2.14C17.174 2.097 15.943 2 14.643 2C11.928 2 10 3.657 10 6.7V9.5H7V13.5H10V22H14V13.5Z" />
+                        </svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/johnpaul-nwudu-7322a2388" target="_blank" class="footer-social-link" aria-label="LinkedIn">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M6.94 5C6.94 5.93 6.18 6.67 5.25 6.67C4.32 6.67 3.56 5.93 3.56 5C3.56 4.07 4.32 3.33 5.25 3.33C6.18 3.33 6.94 4.07 6.94 5ZM7 8.48H3.5V21H7V8.48ZM13.32 8.48H9.84V21H13.28V14.43C13.28 11.23 17.44 10.96 17.44 14.43V21H21V13.22C21 7.01 13.9 7.24 13.28 10.29L13.32 8.48Z"/></svg>
+                    <a href="https://www.linkedin.com/in/johnpaul-nwudu-7322a2388" target="_blank"
+                        class="footer-social-link" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18"
+                            height="18">
+                            <path
+                                d="M6.94 5C6.94 5.93 6.18 6.67 5.25 6.67C4.32 6.67 3.56 5.93 3.56 5C3.56 4.07 4.32 3.33 5.25 3.33C6.18 3.33 6.94 4.07 6.94 5ZM7 8.48H3.5V21H7V8.48ZM13.32 8.48H9.84V21H13.28V14.43C13.28 11.23 17.44 10.96 17.44 14.43V21H21V13.22C21 7.01 13.9 7.24 13.28 10.29L13.32 8.48Z" />
+                        </svg>
                     </a>
                     <a href="#" class="footer-social-link" aria-label="Twitter">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25H21.552L14.325 10.51L22.827 21.75H16.17L10.956 14.933L4.99 21.75H1.68L9.41 12.915L1.254 2.25H8.08L12.793 8.481L18.244 2.25ZM17.083 19.77H18.916L7.084 4.126H5.117L17.083 19.77Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18"
+                            height="18">
+                            <path
+                                d="M18.244 2.25H21.552L14.325 10.51L22.827 21.75H16.17L10.956 14.933L4.99 21.75H1.68L9.41 12.915L1.254 2.25H8.08L12.793 8.481L18.244 2.25ZM17.083 19.77H18.916L7.084 4.126H5.117L17.083 19.77Z" />
+                        </svg>
                     </a>
                 </div>
             </div>
@@ -412,15 +466,27 @@
                 <div class="footer-divider"></div>
                 <ul class="footer-contact">
                     <li>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                            height="16">
+                            <path
+                                d="M12 20.8995L16.9497 15.9497C19.6834 13.2161 19.6834 8.78392 16.9497 6.05025C14.2161 3.31658 9.78392 3.31658 7.05025 6.05025C4.31658 8.78392 4.31658 13.2161 7.05025 15.9497L12 20.8995ZM12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364L12 23.7279ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 15C9.79086 15 8 13.2091 8 11C8 8.79086 9.79086 7 12 7C14.2091 7 16 8.79086 16 11C16 13.2091 14.2091 15 12 15Z" />
+                        </svg>
                         <span>Lagos, Nigeria</span>
                     </li>
                     <li>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM20 7.238L12.072 14.338L4 7.216V19H20V7.238ZM4.511 5L12.061 11.662L19.502 5H4.511Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                            height="16">
+                            <path
+                                d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM20 7.238L12.072 14.338L4 7.216V19H20V7.238ZM4.511 5L12.061 11.662L19.502 5H4.511Z" />
+                        </svg>
                         <span>johnpaulnwudu@gmail.com</span>
                     </li>
                     <li>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M21 16.42V19.9561C21 20.4811 20.5941 20.9167 20.0705 20.9537C19.6544 20.9834 19.3086 21 19 21C10.1634 21 3 13.8366 3 5C3 4.69138 3.01659 4.34561 3.04626 3.9295C3.08337 3.40588 3.51894 3 4.04386 3H7.5801C7.83678 3 8.05176 3.19442 8.07753 3.44971C8.10067 3.67625 8.12218 3.85717 8.14207 3.99271C8.34435 5.35361 8.74753 6.65398 9.32142 7.86095C9.4128 8.05877 9.35636 8.29423 9.18453 8.42733L7.09046 9.99989C8.40033 13.0184 10.9816 15.5997 14 16.9095L15.5709 14.8207C15.7058 14.6453 15.9445 14.5889 16.1438 14.6821C17.3493 15.2545 18.6478 15.6565 20.0057 15.8594C20.1399 15.8792 20.3194 15.9005 20.5439 15.9232C20.7985 15.9494 20.9929 16.1644 20.9929 16.42H21Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                            height="16">
+                            <path
+                                d="M21 16.42V19.9561C21 20.4811 20.5941 20.9167 20.0705 20.9537C19.6544 20.9834 19.3086 21 19 21C10.1634 21 3 13.8366 3 5C3 4.69138 3.01659 4.34561 3.04626 3.9295C3.08337 3.40588 3.51894 3 4.04386 3H7.5801C7.83678 3 8.05176 3.19442 8.07753 3.44971C8.10067 3.67625 8.12218 3.85717 8.14207 3.99271C8.34435 5.35361 8.74753 6.65398 9.32142 7.86095C9.4128 8.05877 9.35636 8.29423 9.18453 8.42733L7.09046 9.99989C8.40033 13.0184 10.9816 15.5997 14 16.9095L15.5709 14.8207C15.7058 14.6453 15.9445 14.5889 16.1438 14.6821C17.3493 15.2545 18.6478 15.6565 20.0057 15.8594C20.1399 15.8792 20.3194 15.9005 20.5439 15.9232C20.7985 15.9494 20.9929 16.1644 20.9929 16.42H21Z" />
+                        </svg>
                         <span>+234 813 583 6268</span>
                     </li>
                 </ul>
@@ -428,7 +494,8 @@
             <div class="footer-col">
                 <h4>Subscribe for Updates</h4>
                 <div class="footer-divider"></div>
-                <p class="footer-subscribe-text">Stay on top of the latest property listings, market insights and investment opportunities.</p>
+                <p class="footer-subscribe-text">Stay on top of the latest property listings, market insights and
+                    investment opportunities.</p>
                 <div class="footer-subscribe">
                     <input type="email" placeholder="Email Address" class="footer-input">
                     <button class="footer-subscribe-btn">Subscribe</button>
@@ -438,7 +505,11 @@
         <div class="footer-bottom">
             <div class="footer-bottom-inner">
                 <div class="footer-lang">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM9.71002 19.6674C8.74743 17.6259 8.15732 15.3742 8.02731 13H4.06189C4.458 16.1765 6.71639 18.7747 9.71002 19.6674ZM10.0307 13C10.1811 15.4388 10.8778 17.7297 12 19.752C13.1222 17.7297 13.8189 15.4388 13.9693 13H10.0307ZM19.9381 13H15.9727C15.8427 15.3742 15.2526 17.6259 14.29 19.6674C17.2836 18.7747 19.542 16.1765 19.9381 13ZM4.06189 11H8.02731C8.15732 8.62577 8.74743 6.37407 9.71002 4.33256C6.71639 5.22533 4.458 7.8235 4.06189 11ZM10.0307 11H13.9693C13.8189 8.56122 13.1222 6.27025 12 4.24799C10.8778 6.27025 10.1811 8.56122 10.0307 11ZM14.29 4.33256C15.2526 6.37407 15.8427 8.62577 15.9727 11H19.9381C19.542 7.8235 17.2836 5.22533 14.29 4.33256Z"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16"
+                        height="16">
+                        <path
+                            d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM9.71002 19.6674C8.74743 17.6259 8.15732 15.3742 8.02731 13H4.06189C4.458 16.1765 6.71639 18.7747 9.71002 19.6674ZM10.0307 13C10.1811 15.4388 10.8778 17.7297 12 19.752C13.1222 17.7297 13.8189 15.4388 13.9693 13H10.0307ZM19.9381 13H15.9727C15.8427 15.3742 15.2526 17.6259 14.29 19.6674C17.2836 18.7747 19.542 16.1765 19.9381 13ZM4.06189 11H8.02731C8.15732 8.62577 8.74743 6.37407 9.71002 4.33256C6.71639 5.22533 4.458 7.8235 4.06189 11ZM10.0307 11H13.9693C13.8189 8.56122 13.1222 6.27025 12 4.24799C10.8778 6.27025 10.1811 8.56122 10.0307 11ZM14.29 4.33256C15.2526 6.37407 15.8427 8.62577 15.9727 11H19.9381C19.542 7.8235 17.2836 5.22533 14.29 4.33256Z" />
+                    </svg>
                     <span>English</span><span>▾</span>
                 </div>
                 <p class="footer-copy">© 2026 <span>Regent Pillars</span>. All Rights Reserved</p>
@@ -450,7 +521,10 @@
         </div>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <script src="./java.js"></script>
 
 </body>
+
 </html>

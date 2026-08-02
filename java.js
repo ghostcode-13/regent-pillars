@@ -1,4 +1,15 @@
 // ==============================
+// AOS SCROLL ANIMATIONS
+// ==============================
+AOS.init({
+    duration: 900,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+});
+
+
+// ==============================
 // HAMBURGER MENU
 // ==============================
 if (document.getElementById('hamburger')) {
@@ -110,30 +121,10 @@ window.addEventListener('load', function () {
             loader.classList.add('loaded');
             setTimeout(function () {
                 loader.style.display = 'none';
-            }, 800);
-        }, 1500);
+            }, 400);
+        }, 300);
     }
 });
-
-// ==============================
-// SCROLL REVEAL
-// ==============================
-const revealObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-            revealObserver.unobserve(entry.target); // reveal once, never remove
-        }
-    });
-}, {
-    threshold: 0.12,
-    rootMargin: '0px 0px -60px 0px'
-});
-
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) {
-    revealObserver.observe(el);
-});
-
 // ==============================
 // CONTACT FORM
 // ===============================
@@ -179,3 +170,4 @@ if (document.getElementById('contactForm')) {
         });
     });
 }
+
